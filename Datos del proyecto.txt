@@ -1,0 +1,58 @@
+ayudeme a hacer un proyecto en laravel y composer, para una tarea de universidad
+nos solicitan un carrito de compras de bajos musicales, tenemos el siguiente esquema
+tecnologias a utilizar, php, laravel, composer.
+home.
+|
+|
+  Inicio 
+  Registro
+|
+|
+Inicio de sesion
+  usuario
+  password
+|
+Registro
+ Nombre
+ Correo electronico
+ Contraseña
+ Confirmar contraseña
+Registrarme 
+Cancelar registro
+|
+Regresa a Inicio de sesion
+|
+|
+tienda de Compras
+ bajos musicales
+ nombre del producto
+ mostrar cantidades por producto 
+ mostrar precio de producto 
+ agregar a carrito
+salir de la tienda (retorna a home)
+|
+|
+Carrito de compras (a un lado de la tienda de compras)
+ Datos del producto
+ Precio unitario
+ IVA 13% 
+ Total a pagar 
+Realizar Pago (Saltar a confirmacion de pago)
+ Limpiar carrito (borra todo lo agregado y retorna las cantidades al inventario.)
+|
+|
+Confirmacion de Pago
+Datos de tarjeta de credito
+Detalle de compra(solamente precios mas iva)
+total a pagar
+Confirmar pago(simular generar factura en PDF)
+Cancelar compra(volver a tienda de productos
+Seguir comprando(volver a tienda de productos)
+
+desarrollo del proyecto, detalle paso a paso y sin avanzar al siguiente punto hasta finalizar
+el punto.
+
+1- Frontend con vistas y todo.
+2- Bases de datos.
+3- Backend todo el CRUD.
+4- subir a Github
